@@ -1,0 +1,9 @@
+requests
+psutil
+pyjwt
+aiohttp
+protobuf-decoder
+pycryptodome
+protobuf
+python-cfonts
+pytz
